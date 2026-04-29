@@ -1,0 +1,84 @@
+{
+  "identifier" : "ScanMindLocalStoreKit",
+  "nonRenewingSubscriptions" : [],
+  "products" : [],
+  "settings" : {
+    "_applicationInternalID" : "0",
+    "_developerTeamID" : "",
+    "_lastSynchronizedDate" : 0
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "scanmind_pro_group",
+      "localizations" : [
+        {
+          "locale" : "zh_CN",
+          "name" : "ScanMind Pro"
+        },
+        {
+          "locale" : "en_US",
+          "name" : "ScanMind Pro"
+        }
+      ],
+      "name" : "ScanMind Pro",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [],
+          "codeOffers" : [],
+          "displayPrice" : "22.00",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "scanmind_pro_monthly_internal",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "解锁无限扫描、OCR、iCloud 同步和批量导出。",
+              "displayName" : "ScanMind Pro 月订阅",
+              "locale" : "zh_CN"
+            },
+            {
+              "description" : "Unlock unlimited scanning, OCR, iCloud sync, and batch export.",
+              "displayName" : "ScanMind Pro Monthly",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "com.example.scanmind.pro.monthly",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "ScanMind Pro Monthly",
+          "subscriptionGroupID" : "scanmind_pro_group",
+          "type" : "RecurringSubscription"
+        },
+        {
+          "adHocOffers" : [],
+          "codeOffers" : [],
+          "displayPrice" : "168.00",
+          "familyShareable" : false,
+          "groupNumber" : 2,
+          "internalID" : "scanmind_pro_yearly_internal",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "解锁无限扫描、OCR、iCloud 同步和批量导出，按年订阅更优惠。",
+              "displayName" : "ScanMind Pro 年订阅",
+              "locale" : "zh_CN"
+            },
+            {
+              "description" : "Unlock unlimited scanning, OCR, iCloud sync, and batch export with annual savings.",
+              "displayName" : "ScanMind Pro Yearly",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "com.example.scanmind.pro.yearly",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "ScanMind Pro Yearly",
+          "subscriptionGroupID" : "scanmind_pro_group",
+          "type" : "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}

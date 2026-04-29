@@ -1,0 +1,1173 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		000000000000000000000201 /* ScanMindApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000101 /* ScanMindApp.swift */; };
+		000000000000000000000202 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000102 /* RootView.swift */; };
+		000000000000000000000240 /* RepositoryFileLocator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000146 /* RepositoryFileLocator.swift */; };
+		00000000000000000000023D /* QualityGateDocumentTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000143 /* QualityGateDocumentTests.swift */; };
+		00000000000000000000023E /* MemoryLeakSmokeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000144 /* MemoryLeakSmokeTests.swift */; };
+		00000000000000000000023F /* AppLaunchPerformanceUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000145 /* AppLaunchPerformanceUITests.swift */; };
+		000000000000000000000242 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000148 /* Assets.xcassets */; };
+		000000000000000000000203 /* ScanModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000103 /* ScanModels.swift */; };
+		000000000000000000000204 /* ScanMindSwiftDataModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000104 /* ScanMindSwiftDataModels.swift */; };
+		000000000000000000000208 /* ScanCaptureService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000108 /* ScanCaptureService.swift */; };
+		000000000000000000000209 /* VisionKitScanCaptureService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000109 /* VisionKitScanCaptureService.swift */; };
+		000000000000000000000218 /* PhotoLibraryScanImporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000011B /* PhotoLibraryScanImporter.swift */; };
+		000000000000000000000219 /* DocumentThumbnailGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000011C /* DocumentThumbnailGenerator.swift */; };
+		00000000000000000000021A /* PDFGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000011D /* PDFGenerator.swift */; };
+		00000000000000000000021B /* SaveDocumentUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000011E /* SaveDocumentUseCase.swift */; };
+		00000000000000000000021C /* PDFPreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000011F /* PDFPreviewView.swift */; };
+		00000000000000000000021F /* DocumentOCRProgressView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000123 /* DocumentOCRProgressView.swift */; };
+		000000000000000000000220 /* OCRTextDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000124 /* OCRTextDetailView.swift */; };
+		00000000000000000000020A /* OCRService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000010A /* OCRService.swift */; };
+		00000000000000000000020B /* VisionOCRService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000010B /* VisionOCRService.swift */; };
+		00000000000000000000021E /* OCRQueueManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000122 /* OCRQueueManager.swift */; };
+		00000000000000000000020C /* AppDependencies.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000010C /* AppDependencies.swift */; };
+		00000000000000000000020D /* AppRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000010E /* AppRouter.swift */; };
+		00000000000000000000020E /* DesignTokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000010F /* DesignTokens.swift */; };
+		000000000000000000000216 /* ScanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000119 /* ScanView.swift */; };
+		000000000000000000000217 /* ScanConfirmationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000011A /* ScanConfirmationView.swift */; };
+		000000000000000000000222 /* SearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000126 /* SearchView.swift */; };
+		00000000000000000000020F /* AppLogger.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000110 /* AppLogger.swift */; };
+		000000000000000000000210 /* AppError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000111 /* AppError.swift */; };
+		000000000000000000000211 /* DocumentRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000114 /* DocumentRepository.swift */; };
+		000000000000000000000212 /* SwiftDataDocumentRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000115 /* SwiftDataDocumentRepository.swift */; };
+		000000000000000000000213 /* FileStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000116 /* FileStore.swift */; };
+		000000000000000000000214 /* LocalFileStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000117 /* LocalFileStore.swift */; };
+		000000000000000000000215 /* SwiftDataDocumentRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000118 /* SwiftDataDocumentRepositoryTests.swift */; };
+		000000000000000000000221 /* OCRSampleSetTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000125 /* OCRSampleSetTests.swift */; };
+		000000000000000000000236 /* OCRAccuracyTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000013C /* OCRAccuracyTests.swift */; };
+		000000000000000000000238 /* LargeDocumentPDFTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000013E /* LargeDocumentPDFTests.swift */; };
+		000000000000000000000239 /* LowEndDevicePerformanceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000013F /* LowEndDevicePerformanceTests.swift */; };
+		00000000000000000000023A /* OfflineModeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000140 /* OfflineModeTests.swift */; };
+		00000000000000000000023C /* RegressionChecklistTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000142 /* RegressionChecklistTests.swift */; };
+		000000000000000000000223 /* SearchPerformanceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000127 /* SearchPerformanceTests.swift */; };
+		000000000000000000000224 /* ClassificationModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000128 /* ClassificationModels.swift */; };
+		000000000000000000000225 /* DocumentFieldExtractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000129 /* DocumentFieldExtractor.swift */; };
+		000000000000000000000226 /* KeywordRuleClassifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000012A /* KeywordRuleClassifier.swift */; };
+		000000000000000000000227 /* OCRTextRedactor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000012B /* OCRTextRedactor.swift */; };
+		000000000000000000000228 /* AIClassificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000012C /* AIClassificationService.swift */; };
+		000000000000000000000229 /* ClassificationFeedbackStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000012D /* ClassificationFeedbackStore.swift */; };
+		00000000000000000000022A /* ClassificationServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000012E /* ClassificationServiceTests.swift */; };
+		000000000000000000000237 /* ClassificationAccuracyTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000013D /* ClassificationAccuracyTests.swift */; };
+		00000000000000000000022B /* CloudSyncService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000012F /* CloudSyncService.swift */; };
+		00000000000000000000022C /* CloudSyncDebugView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000130 /* CloudSyncDebugView.swift */; };
+		00000000000000000000022D /* CloudSyncServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000132 /* CloudSyncServiceTests.swift */; };
+		00000000000000000000022E /* SubscriptionModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000133 /* SubscriptionModels.swift */; };
+		00000000000000000000022F /* StoreKitService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000134 /* StoreKitService.swift */; };
+		000000000000000000000230 /* EntitlementManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000135 /* EntitlementManager.swift */; };
+		000000000000000000000231 /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000136 /* PaywallView.swift */; };
+		000000000000000000000234 /* PrivacySettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000013A /* PrivacySettingsView.swift */; };
+		000000000000000000000235 /* QualitySampleDocumentSetTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000013B /* QualitySampleDocumentSetTests.swift */; };
+		000000000000000000000232 /* SubscriptionUsageStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000138 /* SubscriptionUsageStoreTests.swift */; };
+		00000000000000000000023B /* SubscriptionSandboxConfigurationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000141 /* SubscriptionSandboxConfigurationTests.swift */; };
+		000000000000000000000241 /* StoreKitConfigurationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000147 /* StoreKitConfigurationTests.swift */; };
+		000000000000000000000233 /* SubscriptionPaywallUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000139 /* SubscriptionPaywallUITests.swift */; };
+		00000000000000000000021D /* DocumentLibraryUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000121 /* DocumentLibraryUITests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		000000000000000000000601 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 000000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 000000000000000000000002;
+			remoteInfo = ScanMind;
+		};
+		000000000000000000000603 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 000000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 000000000000000000000002;
+			remoteInfo = ScanMind;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		000000000000000000000003 /* ScanMind.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ScanMind.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000004 /* ScanMindTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ScanMindTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000030 /* ScanMindUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ScanMindUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000101 /* ScanMindApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanMindApp.swift; sourceTree = "<group>"; };
+		000000000000000000000102 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		000000000000000000000103 /* ScanModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanModels.swift; sourceTree = "<group>"; };
+		000000000000000000000146 /* RepositoryFileLocator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RepositoryFileLocator.swift; sourceTree = "<group>"; };
+		000000000000000000000143 /* QualityGateDocumentTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QualityGateDocumentTests.swift; sourceTree = "<group>"; };
+		000000000000000000000144 /* MemoryLeakSmokeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoryLeakSmokeTests.swift; sourceTree = "<group>"; };
+		000000000000000000000145 /* AppLaunchPerformanceUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLaunchPerformanceUITests.swift; sourceTree = "<group>"; };
+		000000000000000000000104 /* ScanMindSwiftDataModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanMindSwiftDataModels.swift; sourceTree = "<group>"; };
+		000000000000000000000108 /* ScanCaptureService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanCaptureService.swift; sourceTree = "<group>"; };
+		000000000000000000000109 /* VisionKitScanCaptureService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisionKitScanCaptureService.swift; sourceTree = "<group>"; };
+		00000000000000000000011B /* PhotoLibraryScanImporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoLibraryScanImporter.swift; sourceTree = "<group>"; };
+		00000000000000000000011C /* DocumentThumbnailGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentThumbnailGenerator.swift; sourceTree = "<group>"; };
+		00000000000000000000011D /* PDFGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFGenerator.swift; sourceTree = "<group>"; };
+		00000000000000000000011E /* SaveDocumentUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaveDocumentUseCase.swift; sourceTree = "<group>"; };
+		00000000000000000000011F /* PDFPreviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFPreviewView.swift; sourceTree = "<group>"; };
+		000000000000000000000123 /* DocumentOCRProgressView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentOCRProgressView.swift; sourceTree = "<group>"; };
+		000000000000000000000124 /* OCRTextDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OCRTextDetailView.swift; sourceTree = "<group>"; };
+		00000000000000000000010A /* OCRService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OCRService.swift; sourceTree = "<group>"; };
+		00000000000000000000010B /* VisionOCRService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisionOCRService.swift; sourceTree = "<group>"; };
+		000000000000000000000122 /* OCRQueueManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OCRQueueManager.swift; sourceTree = "<group>"; };
+		00000000000000000000010C /* AppDependencies.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDependencies.swift; sourceTree = "<group>"; };
+		00000000000000000000010D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		00000000000000000000010E /* AppRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRouter.swift; sourceTree = "<group>"; };
+		00000000000000000000010F /* DesignTokens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignTokens.swift; sourceTree = "<group>"; };
+		000000000000000000000119 /* ScanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanView.swift; sourceTree = "<group>"; };
+		00000000000000000000011A /* ScanConfirmationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanConfirmationView.swift; sourceTree = "<group>"; };
+		000000000000000000000126 /* SearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchView.swift; sourceTree = "<group>"; };
+		000000000000000000000110 /* AppLogger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLogger.swift; sourceTree = "<group>"; };
+		000000000000000000000111 /* AppError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppError.swift; sourceTree = "<group>"; };
+		000000000000000000000128 /* ClassificationModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassificationModels.swift; sourceTree = "<group>"; };
+		000000000000000000000129 /* DocumentFieldExtractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentFieldExtractor.swift; sourceTree = "<group>"; };
+		00000000000000000000012A /* KeywordRuleClassifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeywordRuleClassifier.swift; sourceTree = "<group>"; };
+		00000000000000000000012B /* OCRTextRedactor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OCRTextRedactor.swift; sourceTree = "<group>"; };
+		00000000000000000000012C /* AIClassificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIClassificationService.swift; sourceTree = "<group>"; };
+		00000000000000000000012D /* ClassificationFeedbackStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassificationFeedbackStore.swift; sourceTree = "<group>"; };
+		00000000000000000000012E /* ClassificationServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassificationServiceTests.swift; sourceTree = "<group>"; };
+		00000000000000000000013D /* ClassificationAccuracyTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassificationAccuracyTests.swift; sourceTree = "<group>"; };
+		00000000000000000000012F /* CloudSyncService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloudSyncService.swift; sourceTree = "<group>"; };
+		000000000000000000000130 /* CloudSyncDebugView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloudSyncDebugView.swift; sourceTree = "<group>"; };
+		000000000000000000000131 /* ScanMind.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ScanMind.entitlements; sourceTree = "<group>"; };
+		000000000000000000000132 /* CloudSyncServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloudSyncServiceTests.swift; sourceTree = "<group>"; };
+		000000000000000000000133 /* SubscriptionModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubscriptionModels.swift; sourceTree = "<group>"; };
+		000000000000000000000134 /* StoreKitService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreKitService.swift; sourceTree = "<group>"; };
+		000000000000000000000135 /* EntitlementManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EntitlementManager.swift; sourceTree = "<group>"; };
+		000000000000000000000136 /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
+		00000000000000000000013A /* PrivacySettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivacySettingsView.swift; sourceTree = "<group>"; };
+		00000000000000000000013B /* QualitySampleDocumentSetTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QualitySampleDocumentSetTests.swift; sourceTree = "<group>"; };
+		000000000000000000000137 /* ScanMind.storekit */ = {isa = PBXFileReference; lastKnownFileType = text; path = ScanMind.storekit; sourceTree = "<group>"; };
+		000000000000000000000138 /* SubscriptionUsageStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubscriptionUsageStoreTests.swift; sourceTree = "<group>"; };
+		000000000000000000000141 /* SubscriptionSandboxConfigurationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubscriptionSandboxConfigurationTests.swift; sourceTree = "<group>"; };
+		000000000000000000000147 /* StoreKitConfigurationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreKitConfigurationTests.swift; sourceTree = "<group>"; };
+		000000000000000000000148 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		000000000000000000000139 /* SubscriptionPaywallUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubscriptionPaywallUITests.swift; sourceTree = "<group>"; };
+		000000000000000000000112 /* Debug.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Debug.xcconfig; sourceTree = "<group>"; };
+		000000000000000000000113 /* Release.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Release.xcconfig; sourceTree = "<group>"; };
+		000000000000000000000114 /* DocumentRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentRepository.swift; sourceTree = "<group>"; };
+		000000000000000000000115 /* SwiftDataDocumentRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftDataDocumentRepository.swift; sourceTree = "<group>"; };
+		000000000000000000000116 /* FileStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileStore.swift; sourceTree = "<group>"; };
+		000000000000000000000117 /* LocalFileStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalFileStore.swift; sourceTree = "<group>"; };
+		000000000000000000000118 /* SwiftDataDocumentRepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftDataDocumentRepositoryTests.swift; sourceTree = "<group>"; };
+		000000000000000000000125 /* OCRSampleSetTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OCRSampleSetTests.swift; sourceTree = "<group>"; };
+		00000000000000000000013C /* OCRAccuracyTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OCRAccuracyTests.swift; sourceTree = "<group>"; };
+		00000000000000000000013E /* LargeDocumentPDFTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LargeDocumentPDFTests.swift; sourceTree = "<group>"; };
+		00000000000000000000013F /* LowEndDevicePerformanceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LowEndDevicePerformanceTests.swift; sourceTree = "<group>"; };
+		000000000000000000000140 /* OfflineModeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OfflineModeTests.swift; sourceTree = "<group>"; };
+		000000000000000000000142 /* RegressionChecklistTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegressionChecklistTests.swift; sourceTree = "<group>"; };
+		000000000000000000000127 /* SearchPerformanceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchPerformanceTests.swift; sourceTree = "<group>"; };
+		000000000000000000000121 /* DocumentLibraryUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentLibraryUITests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		000000000000000000000007 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000027 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000032 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		000000000000000000000040 = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000050 /* ScanMind */,
+				000000000000000000000060 /* ScanMindTests */,
+				000000000000000000000062 /* ScanMindUITests */,
+				000000000000000000000015 /* Configs */,
+				000000000000000000000005 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		000000000000000000000060 /* ScanMindTests */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000061 /* Repository */,
+				000000000000000000000063 /* OCR */,
+				000000000000000000000064 /* Search */,
+				000000000000000000000065 /* Classification */,
+				000000000000000000000066 /* CloudSync */,
+				00000000000000000000006C /* Subscription */,
+				00000000000000000000006E /* Quality */,
+				00000000000000000000006F /* PDF */,
+				000000000000000000000070 /* Performance */,
+				000000000000000000000071 /* Offline */,
+			);
+			path = ScanMindTests;
+			sourceTree = "<group>";
+		};
+		000000000000000000000061 /* Repository */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000118 /* SwiftDataDocumentRepositoryTests.swift */,
+			);
+			path = Repository;
+			sourceTree = "<group>";
+		};
+		000000000000000000000063 /* OCR */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000125 /* OCRSampleSetTests.swift */,
+				00000000000000000000013C /* OCRAccuracyTests.swift */,
+			);
+			path = OCR;
+			sourceTree = "<group>";
+		};
+		000000000000000000000062 /* ScanMindUITests */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000121 /* DocumentLibraryUITests.swift */,
+				000000000000000000000139 /* SubscriptionPaywallUITests.swift */,
+				000000000000000000000145 /* AppLaunchPerformanceUITests.swift */,
+			);
+			path = ScanMindUITests;
+			sourceTree = "<group>";
+		};
+		000000000000000000000015 /* Configs */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000112 /* Debug.xcconfig */,
+				000000000000000000000113 /* Release.xcconfig */,
+			);
+			path = Configs;
+			sourceTree = "<group>";
+		};
+		000000000000000000000005 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000003 /* ScanMind.app */,
+				000000000000000000000004 /* ScanMindTests.xctest */,
+				000000000000000000000030 /* ScanMindUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		000000000000000000000050 /* ScanMind */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000051 /* App */,
+				000000000000000000000052 /* Presentation */,
+				00000000000000000000000A /* Domain */,
+				00000000000000000000000B /* Data */,
+				000000000000000000000011 /* Infrastructure */,
+				000000000000000000000148 /* Assets.xcassets */,
+				000000000000000000000137 /* ScanMind.storekit */,
+				00000000000000000000010D /* Info.plist */,
+				000000000000000000000131 /* ScanMind.entitlements */,
+			);
+			path = ScanMind;
+			sourceTree = "<group>";
+		};
+		000000000000000000000051 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000101 /* ScanMindApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		000000000000000000000052 /* Presentation */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000013 /* Navigation */,
+				000000000000000000000014 /* DesignSystem */,
+				000000000000000000000009 /* Home */,
+				000000000000000000000020 /* Document */,
+				00000000000000000000001C /* Scan */,
+				000000000000000000000021 /* Search */,
+				000000000000000000000067 /* CloudSync */,
+				000000000000000000000069 /* Subscription */,
+				00000000000000000000006D /* Privacy */,
+			);
+			path = Presentation;
+			sourceTree = "<group>";
+		};
+		00000000000000000000006D /* Privacy */ = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000013A /* PrivacySettingsView.swift */,
+			);
+			path = Privacy;
+			sourceTree = "<group>";
+		};
+		000000000000000000000069 /* Subscription */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000136 /* PaywallView.swift */,
+			);
+			path = Subscription;
+			sourceTree = "<group>";
+		};
+		000000000000000000000067 /* CloudSync */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000130 /* CloudSyncDebugView.swift */,
+			);
+			path = CloudSync;
+			sourceTree = "<group>";
+		};
+		000000000000000000000020 /* Document */ = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000011F /* PDFPreviewView.swift */,
+				000000000000000000000123 /* DocumentOCRProgressView.swift */,
+				000000000000000000000124 /* OCRTextDetailView.swift */,
+			);
+			path = Document;
+			sourceTree = "<group>";
+		};
+		000000000000000000000013 /* Navigation */ = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000010E /* AppRouter.swift */,
+			);
+			path = Navigation;
+			sourceTree = "<group>";
+		};
+		000000000000000000000014 /* DesignSystem */ = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000010F /* DesignTokens.swift */,
+			);
+			path = DesignSystem;
+			sourceTree = "<group>";
+		};
+		000000000000000000000009 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000102 /* RootView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		00000000000000000000001C /* Scan */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000119 /* ScanView.swift */,
+				00000000000000000000011A /* ScanConfirmationView.swift */,
+			);
+			path = Scan;
+			sourceTree = "<group>";
+		};
+		000000000000000000000021 /* Search */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000126 /* SearchView.swift */,
+			);
+			path = Search;
+			sourceTree = "<group>";
+		};
+		00000000000000000000000A /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000012 /* Models */,
+				000000000000000000000016 /* Errors */,
+				00000000000000000000001F /* UseCases */,
+				000000000000000000000018 /* Repositories */,
+				000000000000000000000019 /* Storage */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		00000000000000000000001F /* UseCases */ = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000011E /* SaveDocumentUseCase.swift */,
+			);
+			path = UseCases;
+			sourceTree = "<group>";
+		};
+		000000000000000000000018 /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000114 /* DocumentRepository.swift */,
+			);
+			path = Repositories;
+			sourceTree = "<group>";
+		};
+		000000000000000000000019 /* Storage */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000116 /* FileStore.swift */,
+			);
+			path = Storage;
+			sourceTree = "<group>";
+		};
+		000000000000000000000016 /* Errors */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000111 /* AppError.swift */,
+			);
+			path = Errors;
+			sourceTree = "<group>";
+		};
+		000000000000000000000012 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000103 /* ScanModels.swift */,
+				000000000000000000000128 /* ClassificationModels.swift */,
+				000000000000000000000133 /* SubscriptionModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		00000000000000000000000B /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000001A /* Repositories */,
+				00000000000000000000000C /* SwiftData */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		00000000000000000000001A /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000115 /* SwiftDataDocumentRepository.swift */,
+			);
+			path = Repositories;
+			sourceTree = "<group>";
+		};
+		000000000000000000000064 /* Search */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000127 /* SearchPerformanceTests.swift */,
+			);
+			path = Search;
+			sourceTree = "<group>";
+		};
+		000000000000000000000065 /* Classification */ = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000012E /* ClassificationServiceTests.swift */,
+				00000000000000000000013D /* ClassificationAccuracyTests.swift */,
+			);
+			path = Classification;
+			sourceTree = "<group>";
+		};
+		000000000000000000000066 /* CloudSync */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000132 /* CloudSyncServiceTests.swift */,
+			);
+			path = CloudSync;
+			sourceTree = "<group>";
+		};
+		00000000000000000000006C /* Subscription */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000138 /* SubscriptionUsageStoreTests.swift */,
+				000000000000000000000141 /* SubscriptionSandboxConfigurationTests.swift */,
+				000000000000000000000147 /* StoreKitConfigurationTests.swift */,
+			);
+			path = Subscription;
+			sourceTree = "<group>";
+		};
+		00000000000000000000006E /* Quality */ = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000013B /* QualitySampleDocumentSetTests.swift */,
+				000000000000000000000146 /* RepositoryFileLocator.swift */,
+				000000000000000000000142 /* RegressionChecklistTests.swift */,
+				000000000000000000000143 /* QualityGateDocumentTests.swift */,
+				000000000000000000000144 /* MemoryLeakSmokeTests.swift */,
+			);
+			path = Quality;
+			sourceTree = "<group>";
+		};
+		00000000000000000000006F /* PDF */ = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000013E /* LargeDocumentPDFTests.swift */,
+			);
+			path = PDF;
+			sourceTree = "<group>";
+		};
+		000000000000000000000070 /* Performance */ = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000013F /* LowEndDevicePerformanceTests.swift */,
+			);
+			path = Performance;
+			sourceTree = "<group>";
+		};
+		000000000000000000000071 /* Offline */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000140 /* OfflineModeTests.swift */,
+			);
+			path = Offline;
+			sourceTree = "<group>";
+		};
+		00000000000000000000000C /* SwiftData */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000104 /* ScanMindSwiftDataModels.swift */,
+			);
+			path = SwiftData;
+			sourceTree = "<group>";
+		};
+		00000000000000000000000E /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000000F /* Scan */,
+				000000000000000000000010 /* OCR */,
+				00000000000000000000001E /* PDF */,
+				00000000000000000000001D /* Thumbnail */,
+				000000000000000000000068 /* CloudSync */,
+				00000000000000000000006A /* StoreKit */,
+				00000000000000000000006B /* Subscription */,
+				000000000000000000000129 /* DocumentFieldExtractor.swift */,
+				00000000000000000000012A /* KeywordRuleClassifier.swift */,
+				00000000000000000000012B /* OCRTextRedactor.swift */,
+				00000000000000000000012C /* AIClassificationService.swift */,
+				00000000000000000000012D /* ClassificationFeedbackStore.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		00000000000000000000000F /* Scan */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000108 /* ScanCaptureService.swift */,
+				000000000000000000000109 /* VisionKitScanCaptureService.swift */,
+				00000000000000000000011B /* PhotoLibraryScanImporter.swift */,
+			);
+			path = Scan;
+			sourceTree = "<group>";
+		};
+		000000000000000000000010 /* OCR */ = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000010A /* OCRService.swift */,
+				00000000000000000000010B /* VisionOCRService.swift */,
+				000000000000000000000122 /* OCRQueueManager.swift */,
+			);
+			path = OCR;
+			sourceTree = "<group>";
+		};
+		00000000000000000000001D /* Thumbnail */ = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000011C /* DocumentThumbnailGenerator.swift */,
+			);
+			path = Thumbnail;
+			sourceTree = "<group>";
+		};
+		00000000000000000000001E /* PDF */ = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000011D /* PDFGenerator.swift */,
+			);
+			path = PDF;
+			sourceTree = "<group>";
+		};
+		000000000000000000000068 /* CloudSync */ = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000012F /* CloudSyncService.swift */,
+			);
+			path = CloudSync;
+			sourceTree = "<group>";
+		};
+		00000000000000000000006A /* StoreKit */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000134 /* StoreKitService.swift */,
+			);
+			path = StoreKit;
+			sourceTree = "<group>";
+		};
+		00000000000000000000006B /* Subscription */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000135 /* EntitlementManager.swift */,
+			);
+			path = Subscription;
+			sourceTree = "<group>";
+		};
+		000000000000000000000011 /* Infrastructure */ = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000010C /* AppDependencies.swift */,
+				000000000000000000000017 /* Logging */,
+				00000000000000000000001B /* Storage */,
+				00000000000000000000000E /* Services */,
+			);
+			path = Infrastructure;
+			sourceTree = "<group>";
+		};
+		00000000000000000000001B /* Storage */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000117 /* LocalFileStore.swift */,
+			);
+			path = Storage;
+			sourceTree = "<group>";
+		};
+		000000000000000000000017 /* Logging */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000110 /* AppLogger.swift */,
+			);
+			path = Logging;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		000000000000000000000002 /* ScanMind */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000302 /* Build configuration list for PBXNativeTarget "ScanMind" */;
+			buildPhases = (
+				000000000000000000000006 /* Sources */,
+				000000000000000000000007 /* Frameworks */,
+				000000000000000000000008 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ScanMind;
+			productName = ScanMind;
+			productReference = 000000000000000000000003 /* ScanMind.app */;
+			productType = "com.apple.product-type.application";
+		};
+		000000000000000000000022 /* ScanMindTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000303 /* Build configuration list for PBXNativeTarget "ScanMindTests" */;
+			buildPhases = (
+				000000000000000000000026 /* Sources */,
+				000000000000000000000027 /* Frameworks */,
+				000000000000000000000028 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				000000000000000000000602 /* PBXTargetDependency */,
+			);
+			name = ScanMindTests;
+			productName = ScanMindTests;
+			productReference = 000000000000000000000004 /* ScanMindTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		000000000000000000000023 /* ScanMindUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000304 /* Build configuration list for PBXNativeTarget "ScanMindUITests" */;
+			buildPhases = (
+				000000000000000000000031 /* Sources */,
+				000000000000000000000032 /* Frameworks */,
+				000000000000000000000033 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				000000000000000000000604 /* PBXTargetDependency */,
+			);
+			name = ScanMindUITests;
+			productName = ScanMindUITests;
+			productReference = 000000000000000000000030 /* ScanMindUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		000000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					000000000000000000000002 = {
+						CreatedOnToolsVersion = 15.0;
+						SystemCapabilities = {
+							com.apple.iCloud = {
+								enabled = 1;
+							};
+						};
+					};
+					000000000000000000000022 = {
+						CreatedOnToolsVersion = 15.0;
+						TestTargetID = 000000000000000000000002;
+					};
+					000000000000000000000023 = {
+						CreatedOnToolsVersion = 15.0;
+						TestTargetID = 000000000000000000000002;
+					};
+				};
+			};
+			buildConfigurationList = 000000000000000000000301 /* Build configuration list for PBXProject "ScanMind" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 000000000000000000000040;
+			productRefGroup = 000000000000000000000005 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				000000000000000000000002 /* ScanMind */,
+				000000000000000000000022 /* ScanMindTests */,
+				000000000000000000000023 /* ScanMindUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		000000000000000000000008 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000242 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000028 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000033 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		000000000000000000000006 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000201 /* ScanMindApp.swift in Sources */,
+				000000000000000000000202 /* RootView.swift in Sources */,
+				000000000000000000000203 /* ScanModels.swift in Sources */,
+				000000000000000000000204 /* ScanMindSwiftDataModels.swift in Sources */,
+				000000000000000000000208 /* ScanCaptureService.swift in Sources */,
+				000000000000000000000209 /* VisionKitScanCaptureService.swift in Sources */,
+				000000000000000000000218 /* PhotoLibraryScanImporter.swift in Sources */,
+				000000000000000000000219 /* DocumentThumbnailGenerator.swift in Sources */,
+				00000000000000000000021A /* PDFGenerator.swift in Sources */,
+				00000000000000000000021B /* SaveDocumentUseCase.swift in Sources */,
+				00000000000000000000021C /* PDFPreviewView.swift in Sources */,
+				00000000000000000000021F /* DocumentOCRProgressView.swift in Sources */,
+				000000000000000000000220 /* OCRTextDetailView.swift in Sources */,
+				00000000000000000000020A /* OCRService.swift in Sources */,
+				00000000000000000000020B /* VisionOCRService.swift in Sources */,
+				00000000000000000000021E /* OCRQueueManager.swift in Sources */,
+				00000000000000000000020C /* AppDependencies.swift in Sources */,
+				00000000000000000000020D /* AppRouter.swift in Sources */,
+				00000000000000000000020E /* DesignTokens.swift in Sources */,
+				000000000000000000000216 /* ScanView.swift in Sources */,
+				000000000000000000000217 /* ScanConfirmationView.swift in Sources */,
+				000000000000000000000222 /* SearchView.swift in Sources */,
+				00000000000000000000020F /* AppLogger.swift in Sources */,
+				000000000000000000000210 /* AppError.swift in Sources */,
+				000000000000000000000211 /* DocumentRepository.swift in Sources */,
+				000000000000000000000212 /* SwiftDataDocumentRepository.swift in Sources */,
+				000000000000000000000213 /* FileStore.swift in Sources */,
+				000000000000000000000214 /* LocalFileStore.swift in Sources */,
+				000000000000000000000224 /* ClassificationModels.swift in Sources */,
+				000000000000000000000225 /* DocumentFieldExtractor.swift in Sources */,
+				000000000000000000000226 /* KeywordRuleClassifier.swift in Sources */,
+				000000000000000000000227 /* OCRTextRedactor.swift in Sources */,
+				000000000000000000000228 /* AIClassificationService.swift in Sources */,
+				000000000000000000000229 /* ClassificationFeedbackStore.swift in Sources */,
+				00000000000000000000022B /* CloudSyncService.swift in Sources */,
+				00000000000000000000022C /* CloudSyncDebugView.swift in Sources */,
+				00000000000000000000022E /* SubscriptionModels.swift in Sources */,
+				00000000000000000000022F /* StoreKitService.swift in Sources */,
+				000000000000000000000230 /* EntitlementManager.swift in Sources */,
+				000000000000000000000231 /* PaywallView.swift in Sources */,
+				000000000000000000000234 /* PrivacySettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000026 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000215 /* SwiftDataDocumentRepositoryTests.swift in Sources */,
+				000000000000000000000221 /* OCRSampleSetTests.swift in Sources */,
+				000000000000000000000236 /* OCRAccuracyTests.swift in Sources */,
+				000000000000000000000238 /* LargeDocumentPDFTests.swift in Sources */,
+				000000000000000000000239 /* LowEndDevicePerformanceTests.swift in Sources */,
+				00000000000000000000023A /* OfflineModeTests.swift in Sources */,
+				000000000000000000000240 /* RepositoryFileLocator.swift in Sources */,
+				00000000000000000000023C /* RegressionChecklistTests.swift in Sources */,
+				00000000000000000000023D /* QualityGateDocumentTests.swift in Sources */,
+				00000000000000000000023E /* MemoryLeakSmokeTests.swift in Sources */,
+				000000000000000000000223 /* SearchPerformanceTests.swift in Sources */,
+				00000000000000000000022A /* ClassificationServiceTests.swift in Sources */,
+				000000000000000000000237 /* ClassificationAccuracyTests.swift in Sources */,
+				00000000000000000000022D /* CloudSyncServiceTests.swift in Sources */,
+				000000000000000000000232 /* SubscriptionUsageStoreTests.swift in Sources */,
+				00000000000000000000023B /* SubscriptionSandboxConfigurationTests.swift in Sources */,
+				000000000000000000000241 /* StoreKitConfigurationTests.swift in Sources */,
+				000000000000000000000235 /* QualitySampleDocumentSetTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000031 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				00000000000000000000021D /* DocumentLibraryUITests.swift in Sources */,
+				000000000000000000000233 /* SubscriptionPaywallUITests.swift in Sources */,
+				00000000000000000000023F /* AppLaunchPerformanceUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		000000000000000000000602 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 000000000000000000000002 /* ScanMind */;
+			targetProxy = 000000000000000000000601 /* PBXContainerItemProxy */;
+		};
+		000000000000000000000604 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 000000000000000000000002 /* ScanMind */;
+			targetProxy = 000000000000000000000603 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		000000000000000000000401 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		000000000000000000000402 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		000000000000000000000403 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 000000000000000000000112 /* Debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CODE_SIGN_ENTITLEMENTS = ScanMind/ScanMind.entitlements;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ScanMind/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.scanmind;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		000000000000000000000404 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 000000000000000000000113 /* Release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CODE_SIGN_ENTITLEMENTS = ScanMind/ScanMind.entitlements;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ScanMind/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.scanmind;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		000000000000000000000405 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.scanmind.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ScanMind.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ScanMind";
+				TEST_TARGET_NAME = ScanMind;
+			};
+			name = Debug;
+		};
+		000000000000000000000406 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.scanmind.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ScanMind.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ScanMind";
+				TEST_TARGET_NAME = ScanMind;
+			};
+			name = Release;
+		};
+		000000000000000000000407 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.scanmind.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = ScanMind;
+			};
+			name = Debug;
+		};
+		000000000000000000000408 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.scanmind.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = ScanMind;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		000000000000000000000301 /* Build configuration list for PBXProject "ScanMind" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000401 /* Debug */,
+				000000000000000000000402 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000302 /* Build configuration list for PBXNativeTarget "ScanMind" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000403 /* Debug */,
+				000000000000000000000404 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000303 /* Build configuration list for PBXNativeTarget "ScanMindTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000405 /* Debug */,
+				000000000000000000000406 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000304 /* Build configuration list for PBXNativeTarget "ScanMindUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000407 /* Debug */,
+				000000000000000000000408 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = 000000000000000000000001 /* Project object */;
+}

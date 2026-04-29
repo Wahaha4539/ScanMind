@@ -1,0 +1,6 @@
+// Debug 构建配置。
+// 签名相关值保留在 Xcode Target 中，避免在仓库里硬编码个人 Team ID。
+SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG $(inherited)
+GCC_PREPROCESSOR_DEFINITIONS = DEBUG=1 $(inherited)
+ENABLE_TESTABILITY = YES
+ONLY_ACTIVE_ARCH = YES

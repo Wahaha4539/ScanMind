@@ -1,0 +1,5 @@
+// Release 构建配置。
+// 当前只集中维护通用发布开关，后续可继续迁移 Bundle ID、版本号等可共享配置。
+SWIFT_COMPILATION_MODE = wholemodule
+VALIDATE_PRODUCT = YES
+ENABLE_NS_ASSERTIONS = NO
